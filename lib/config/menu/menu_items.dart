@@ -11,17 +11,17 @@ class MenuItem {
       required this.subTitle,
       required this.link,
       required this.icon});
-
-  static const appMenuItems = <MenuItem>[
-    MenuItem(
-        title: "Buttons",
-        subTitle: "Many buttons in Fluttler",
-        link: "/buttons",
-        icon: Icons.smart_button_outlined),
-    MenuItem(
-        title: "Cards",
-        subTitle: "Container estilizado",
-        link: "/card",
-        icon: Icons.credit_card)
-  ];
 }
+
+const appMenuItems = <MenuItem>[
+  MenuItem(
+      title: "Buttons",
+      subTitle: "Many buttons in Fluttler",
+      link: "/buttons",
+      icon: Icons.smart_button_outlined),
+  MenuItem(
+      title: "Cards",
+      subTitle: "Container estilizado",
+      link: "/card",
+      icon: Icons.credit_card)
+];
