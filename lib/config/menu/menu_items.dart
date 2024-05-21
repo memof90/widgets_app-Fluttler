@@ -23,5 +23,10 @@ const appMenuItems = <MenuItem>[
       title: "Cards",
       subTitle: "Container estilizado",
       link: "/cards",
-      icon: Icons.credit_card)
+      icon: Icons.credit_card),
+  MenuItem(
+      title: "Progreess Indicators",
+      subTitle: "General and controls",
+      link: "/progress",
+      icon: Icons.refresh_rounded)
 ];
