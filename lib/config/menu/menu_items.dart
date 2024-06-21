@@ -34,4 +34,14 @@ const appMenuItems = <MenuItem>[
       subTitle: "Indicators in screens",
       link: "/snackbar",
       icon: Icons.info_outline),
+  MenuItem(
+      title: "Animated container",
+      subTitle: "Stateful widget animated",
+      link: "/animated",
+      icon: Icons.check_box_outline_blank_rounded),
+  MenuItem(
+      title: "UI controls + Titles",
+      subTitle: "Una serie de controles de Fluttler",
+      link: "/controls",
+      icon: Icons.card_travel_rounded),
 ];
