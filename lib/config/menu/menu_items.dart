@@ -44,4 +44,9 @@ const appMenuItems = <MenuItem>[
       subTitle: "Una serie de controles de Fluttler",
       link: "/controls",
       icon: Icons.card_travel_rounded),
+  MenuItem(
+      title: "Introducción to aplication",
+      subTitle: "little turotial to application",
+      link: "/tutorial",
+      icon: Icons.accessible_rounded),
 ];
