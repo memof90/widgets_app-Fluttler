@@ -49,4 +49,9 @@ const appMenuItems = <MenuItem>[
       subTitle: "little turotial to application",
       link: "/tutorial",
       icon: Icons.accessible_rounded),
+  MenuItem(
+      title: "Infinity ScrollView",
+      subTitle: "Learn to create infinity scrollView",
+      link: "/infinity",
+      icon: Icons.screenshot_outlined),
 ];
