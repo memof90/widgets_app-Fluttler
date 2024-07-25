@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:widgets_app/config/menu/menu_items.dart';
+import 'package:widgets_app/presentation/screens/home/side_menu.dart';
 
 class HomeScreen extends StatelessWidget {
   static const String name = 'home_screen';
@@ -9,16 +10,32 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final scaffoldkey = GlobalKey<ScaffoldState>();
+
     return Scaffold(
-        appBar: AppBar(
-          title: const Text('Flutter + Material 3'),
-        ),
-        body: ListView.builder(
-            itemCount: appMenuItems.length,
-            itemBuilder: ((context, int index) {
-              final menuItems = appMenuItems[index];
-              return _CustomListItem(menuItems: menuItems);
-            })));
+      key: scaffoldkey,
+      appBar: AppBar(
+        title: const Text('Flutter + Material 3'),
+      ),
+      body: const _HomeView(),
+      drawer: SideMenu(
+        scaffoldKey: scaffoldkey,
+      ),
+    );
+  }
+}
+
+class _HomeView extends StatelessWidget {
+  const _HomeView();
+
+  @override
+  Widget build(BuildContext context) {
+    return ListView.builder(
+        itemCount: appMenuItems.length,
+        itemBuilder: ((context, int index) {
+          final menuItems = appMenuItems[index];
+          return _CustomListItem(menuItems: menuItems);
+        }));
   }
 }
 

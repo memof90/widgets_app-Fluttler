@@ -54,4 +54,14 @@ const appMenuItems = <MenuItem>[
       subTitle: "Learn to create infinity scrollView",
       link: "/infinity",
       icon: Icons.screenshot_outlined),
+  MenuItem(
+      title: "Riverpod counter",
+      subTitle: "Learn manage state with riverpod",
+      link: "/counter",
+      icon: Icons.countertops),
+  MenuItem(
+      title: "Theme Chager whit Riverpod",
+      subTitle: "Learn manage state with riverpod",
+      link: "/theme_changer",
+      icon: Icons.color_lens),
 ];

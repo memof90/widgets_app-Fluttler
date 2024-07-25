@@ -7,3 +7,5 @@ export 'package:widgets_app/presentation/screens/infinity_scrollview/infinity_sc
 export 'package:widgets_app/presentation/screens/progress/progress_screen.dart';
 export 'package:widgets_app/presentation/screens/snackbar/snackbar_screen.dart';
 export 'package:widgets_app/presentation/screens/controls/controls_screen.dart';
+export 'package:widgets_app/presentation/screens/counter/counter_screen.dart';
+export 'package:widgets_app/presentation/screens/theme/theme_changer_screen.dart';
